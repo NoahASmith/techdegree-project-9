@@ -259,7 +259,16 @@ li {
   padding: 0;
 }
 
-.select {
+.chartOptions button {
+  background-color: transparent;
+  border: 0;
+  border-radius: 15px;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.chartOptions .select {
   background-color: #81c98f;
   border-radius: 15px;
   color: #fff;
