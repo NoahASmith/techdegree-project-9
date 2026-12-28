@@ -173,7 +173,7 @@ li {
         font-weight: 800;
         @media screen and (min-width: 1024px){
                 margin-left: 100px; 
-                width: calc(10% - $hgt);
+                width: calc(10% - #{$hgt});
         }
 }
 
@@ -202,7 +202,7 @@ li {
                 display: block;
         }
         @media screen and (min-width: 1024px) {
-                width: calc(60% - $hgt);
+                width: calc(60% - #{$hgt});
         }
 }
 

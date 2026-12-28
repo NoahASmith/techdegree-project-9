@@ -165,7 +165,7 @@ li {
 @media screen and (min-width: 1024px) {
   .dashboard-title {
     margin-left: 100px;
-    width: calc(10% - $hgt);
+    width: calc(10% - 70px);
   }
 }
 
@@ -201,7 +201,7 @@ li {
 
 @media screen and (min-width: 1024px) {
   .search {
-    width: calc(60% - $hgt);
+    width: calc(60% - 70px);
   }
 }
 

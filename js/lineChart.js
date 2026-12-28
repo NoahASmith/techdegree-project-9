@@ -1,6 +1,6 @@
 const firstChart = document.getElementById('lineChart').getContext('2d');
 
-Chart.defaults.global.animation.easeing = 'easeInQuint'
+Chart.defaults.global.animation.easing = 'easeInQuint'
 Chart.defaults.global.animation.duration = 2500
 
 let line = new Chart(firstChart, {
